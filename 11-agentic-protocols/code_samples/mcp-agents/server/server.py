@@ -27,6 +27,8 @@ from mcp.types import TextContent, Tool, SamplingMessage
 
 from .event_store import SimpleEventStore
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 
